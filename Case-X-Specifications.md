@@ -14,4 +14,4 @@ This task involves analyzing the design and brainstorming about a product called
 
 ## PDF explanation of problem to solve
 
-[PDF Doc for specifications of Case X product](/images/OnlineMedEd_CandidateExercise_Engineering.pdf)
+[PDF Doc for specifications of Case X product](images/OnlineMedEd_CandidateExercise_Engineering.pdf)
