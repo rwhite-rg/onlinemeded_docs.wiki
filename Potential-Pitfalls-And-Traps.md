@@ -24,7 +24,7 @@ Lots of people may be trying to view the video content and answer questions all 
 
 ### Potential Solutions
 
-We'll need to optimize our content access (see [[Scaling]] page for more ideas on this).  Also, we may need to code around it to handle exceptions that might come up from latency.  The DevOps crew may also be able to show custom pages to people having problems loading the page to inform them that there's some problems and to be patient.  This would manage users' expectations.
+We'll need to optimize our content access (see [[Scaling Concerns|Scaling-Concerns]] page for more ideas on this).  Also, we may need to code around it to handle exceptions that might come up from latency.  The DevOps crew may also be able to show custom pages to people having problems loading the page to inform them that there's some problems and to be patient.  This would manage users' expectations.
 
 ## Deadlines
 
