@@ -4,7 +4,11 @@ This article is designed to address potential concerns over scaling and how to b
 
 # Details
 
+## Some caveats
+
 A lot of this concern and how we'd address it when making the product will revolve around the hardware being used for the project.  If this product was being hosted in a cloud environment, there are good tools for automatically scaling applications based on number of instances (horizontal scaling) or individual instance speciciations (vertical scaling).
+
+## Potential developer solutions
 
 As for specific problems that developers could handle, I'd recommend the following:
 * Database optimization
